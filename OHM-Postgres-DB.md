@@ -25,12 +25,12 @@ We are going to execute one of the most expensive queries, which has been runnin
 ## Results at 2023 - 11 - 17
 
 - https://explain.dalibo.com/plan/95df8af46c5148ee
-[https://gist.github.com/Rub21/198cff84e7937dd5a56e91bdcccec99f](https://gist.github.com/Rub21/198cff84e7937dd5a56e91bdcccec99f)
+- [https://gist.github.com/Rub21/198cff84e7937dd5a56e91bdcccec99f](https://gist.github.com/Rub21/198cff84e7937dd5a56e91bdcccec99f)
 
 ## Results at 2023 - 29 - 17
 
-https://explain.dalibo.com/plan/f2f91gcd885a1d9h
-[https://gist.github.com/Rub21/20444c089865c3219cecdb3fe2af09c8](https://gist.github.com/Rub21/20444c089865c3219cecdb3fe2af09c8)
+- https://explain.dalibo.com/plan/f2f91gcd885a1d9h
+- [https://gist.github.com/Rub21/20444c089865c3219cecdb3fe2af09c8](https://gist.github.com/Rub21/20444c089865c3219cecdb3fe2af09c8)
 
 
 TODO:  Explain ☝️ the performance results
