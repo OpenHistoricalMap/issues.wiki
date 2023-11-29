@@ -22,12 +22,14 @@ We are going to execute one of the most expensive queries, which has been runnin
       AND current_relation_members.relation_id = ANY('{265,270,297,306,311,312,1080,1123,2287,2756,2771,2909,2913,2970,2972,2973,2988,2998,3001,3008,3084,3098,3101,3103,3105}'::int[]);
  ```
 
-## Results at 2023 - 11 - 17
+## Results at 2023/11/17
 
 - https://explain.dalibo.com/plan/95df8af46c5148ee
 - https://gist.github.com/Rub21/198cff84e7937dd5a56e91bdcccec99f
 
-## Results at 2023 - 29 - 17
+## Results at 2023/29/17 after setting up a [new configuration](https://github.com/OpenHistoricalMap/issues/issues/633#issuecomment-1821123424)
+
+
 
 - https://explain.dalibo.com/plan/f2f91gcd885a1d9h
 - https://gist.github.com/Rub21/20444c089865c3219cecdb3fe2af09c8
